@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gean Trindade Pereira, PhD: Data Scientist and AI Researcher</title>
+<meta name="description" content="Data scientist at Kunumi Research Institute with a double-degree PhD from the University of São Paulo (Brazil) and La Rochelle Université (France). Microsoft Research PhD Fellow, 2022. Data-efficient deep learning, AutoML and LLMs.">
+<link rel="canonical" href="https://geantrindade.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://geantrindade.github.io/">
+<meta property="og:title" content="Gean Trindade Pereira, PhD">
+<meta property="og:description" content="I care about building AI that learns more from less. Data scientist with a double-degree PhD from Brazil and France.">
+<meta property="og:image" content="https://geantrindade.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gean Trindade Pereira","jobTitle":"Data Scientist","worksFor":{"@type":"Organization","name":"Kunumi Research Institute"},"alumniOf":["University of São Paulo","La Rochelle Université","Federal University of São Carlos","Federal University of Pampa"],"award":"Microsoft Research PhD Fellowship (2022)","url":"https://geantrindade.github.io/","sameAs":["https://github.com/geantrindade","https://www.linkedin.com/in/gean-trindade","https://scholar.google.com.br/citations?user=lVhupSUAAAAJ","https://orcid.org/0000-0001-6586-6401","https://www.researchgate.net/profile/Gean-Pereira"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <nav class="nav" aria-label="Main">
+    <a href="/">Gean Trindade Pereira</a>
+    <ul>
+      <li><a href="#work">Research</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="intro">
+    <div>
+      <h1>I care about building AI that learns more from less.</h1>
+      <p class="lede">I’m Gean, a data scientist at Kunumi Research Institute. I hold a double-degree PhD in Computer Science from the University of São Paulo, in Brazil, and La Rochelle Université, in France. I study how to train good models with fewer labeled examples and less computing power.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:geantrinpereira@gmail.com">Email me</a>
+        <a class="btn btn-line" href="/cv/">View my CV</a>
+      </div>
+    </div>
+    <img src="/img/gean.jpg" width="640" height="640" alt="Portrait of Gean Trindade Pereira">
+  </div>
+
+  <figure class="lattice">
+    <svg id="topology" viewBox="0 0 1300 250" role="img" aria-label="Animated graph of 120 connections in which a path keeps adjusting, one node at a time"></svg>
+    <figcaption>
+      <p>A toy version of the search in my Active-DiNTS paper: the path adjusts step by step across 12 layers, 4 resolutions and 120 possible connections. Click any node to send the path through it.</p>
+      <div class="controls">
+        <button class="btn btn-line" id="pause" type="button" hidden>Pause</button>
+        <button class="btn btn-line" id="rerun" type="button" hidden>Run the search again</button>
+      </div>
+    </figcaption>
+  </figure>
+</header>
+
+<main id="main">
+  <section class="band proof" aria-label="Highlights">
+    <div>
+      <h2>Microsoft Research PhD Fellow</h2>
+      <p>Awarded in 2022 for my doctoral work on neural networks. <a href="https://cemeai.icmc.usp.br/o-valor-do-reconhecimento-de-um-microsoft-research-phd-fellowship/">Read the interview (in Portuguese)</a>.</p>
+    </div>
+    <div>
+      <h2>Double-degree PhD, Brazil and France</h2>
+      <p>Completed in 2024 at the University of São Paulo and La Rochelle Université, with FAPESP, CAPES and ANIMOnS scholarships.</p>
+    </div>
+    <div>
+      <h2>Published in Nature Machine Intelligence</h2>
+      <p>Also in Information Sciences, GECCO, IEEE CEC and a NeurIPS workshop. <a href="#publications">See all 12 publications</a>.</p>
+    </div>
+  </section>
+
+  <section class="band dark feature" id="work">
+    <div>
+      <h2>Better tumor segmentation, 27&nbsp;times faster to search</h2>
+      <p>Designing a network for 3D medical scans usually takes many GPUs and a large set of expert-labeled volumes. Active-DiNTS searches for the architecture and chooses which scans are worth labeling at the same time, on a single GPU.</p>
+      <p>Its fastest variant matched DiNTS, the earlier method searched on pancreas scans, in 0.21 GPU-days instead of 5.8. With the full budget, it reached the highest average Dice score in the comparison.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2610.04787">Read the paper</a>
+        <a href="https://github.com/geantrindade/Active-DiNTS">Get the code</a>
+      </div>
+    </div>
+    <figure class="chart">
+      <p class="chart-title">Average Dice score on brain tumor MRI (higher is better)</p>
+      <dl class="bars">
+          <dt>nnU-Net</dt><dd style="--v:61.10">61.10</dd>
+          <dt>C2FNAS</dt><dd style="--v:61.98">61.98</dd>
+          <dt>DiNTS, searched on pancreas</dt><dd style="--v:62.56">62.56</dd>
+          <dt>DiNTS, searched on brain</dt><dd style="--v:72.97">72.97</dd>
+          <dt>Active-DiNTS</dt><dd class="mine" style="--v:77.83">77.83</dd>
+      </dl>
+      <figcaption class="note">Medical Segmentation Decathlon, Task 01. Baseline scores come from their original papers. Gains are on edema and non-enhancing core; enhancing tumor did not improve. 2026 preprint.</figcaption>
+    </figure>
+  </section>
+
+  <section class="band feature">
+    <figure class="dots-fig">
+      <svg class="dots" viewBox="0 0 1000 500" role="img" aria-label="A grid of 2,500 dots with one highlighted">
+        <defs><pattern id="d" width="14.2857" height="14.2857" patternUnits="userSpaceOnUse"><circle cx="7.14" cy="7.14" r="3" fill="#B4ADA4"/></pattern></defs>
+        <rect width="1000" height="500" fill="url(#d)"/>
+        <circle cx="635.7" cy="207.1" r="11" fill="#F04E44"/>
+      </svg>
+      <figcaption class="note">One dot in about 2,500: the 0.04% of the NAS-Bench-101 search space the method needed to learn from.</figcaption>
+    </figure>
+    <div>
+      <h2>Predicting a network’s accuracy from 172 examples</h2>
+      <p>Training thousands of networks to find a good one is expensive. MbML-NAS describes each network with a few readable features, then uses simple regression models to predict how well it will perform.</p>
+      <p>It found architectures comparable to or better than most baselines on two standard benchmarks, and you can inspect why it chose them.</p>
+      <div class="links">
+        <a href="https://doi.org/10.1016/j.ins.2023.119642">Read the paper in Information Sciences</a>
+        <a href="https://github.com/geantrindade/MbML-NAS">Get the code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pair" aria-label="More research">
+    <div>
+      <h3>Making neural networks harder to fool</h3>
+      <p>Tiny, invisible changes to an input can make a network see something else entirely. In Nature Machine Intelligence, my supervisor and I discuss what this flaw reveals and how to build sturdier models.</p>
+      <div class="links"><a href="https://www.nature.com/articles/s42256-019-0116-2">Read the article</a></div>
+    </div>
+    <div>
+      <h3>Evolving rules that classify DNA</h3>
+      <p>For my master’s I used genetic algorithms to evolve classification rules for transposable elements, stretches of DNA that move around the genome. The work led to papers at GECCO, IEEE CEC, EPIA and BRACIS.</p>
+      <div class="links"><a href="https://dl.acm.org/doi/abs/10.1145/3321707.3321863">Read the GECCO paper</a></div>
+    </div>
+  </section>
+
+  <section class="band" id="skills">
+    <h2>What I work with</h2>
+    <div class="skills">
+      <div><h3>Language and generative AI</h3><p>Large language models, fine-tuning, LLMOps, NLP and speech recognition, with Hugging Face, Ollama, Whisper, and the OpenAI and Claude APIs.</p></div>
+      <div><h3>Computer vision and deep learning</h3><p>Medical image segmentation, self-supervised, few-shot and active learning, with PyTorch, TensorFlow, Keras, MONAI, OpenCV, YOLO and ONNX.</p></div>
+      <div><h3>Risk, forecasting and decisions</h3><p>Credit risk modeling, time series, fairness and explainable AI, with scikit-learn, XGBoost, Statsmodels, Skforecast, Spark and Databricks.</p></div>
+      <div><h3>AutoML and optimization</h3><p>Neural architecture search, meta-learning, evolutionary, multi-objective and Bayesian optimization, with Auto-sklearn, Auto-PyTorch and H2O.</p></div>
+      <div><h3>Getting models into production</h3><p>AWS (EC2, SageMaker, Lambda), Google Cloud, Azure, Docker, Kubernetes, CI/CD, MLflow, FastAPI and Flask.</p></div>
+      <div><h3>Software engineering</h3><p>Python, Java, JavaScript, R, SQL and NoSQL. A software engineering degree, test-driven development, Scrum, Git and Linux.</p></div>
+    </div>
+  </section>
+
+  <section class="band career" id="experience">
+    <h2>From software engineer to AI researcher</h2>
+    <div class="lanes" aria-hidden="true">
+      <span class="corner"></span>
+      <span class="year" style="grid-column:2/span 12">2012</span>
+      <span class="stripe" style="grid-column:2/span 12"></span>
+      <span class="year" style="grid-column:14/span 12">2013</span>
+      <span class="year" style="grid-column:26/span 12">2014</span>
+      <span class="stripe" style="grid-column:26/span 12"></span>
+      <span class="year" style="grid-column:38/span 12">2015</span>
+      <span class="year" style="grid-column:50/span 12">2016</span>
+      <span class="stripe" style="grid-column:50/span 12"></span>
+      <span class="year" style="grid-column:62/span 12">2017</span>
+      <span class="year" style="grid-column:74/span 12">2018</span>
+      <span class="stripe" style="grid-column:74/span 12"></span>
+      <span class="year" style="grid-column:86/span 12">2019</span>
+      <span class="year" style="grid-column:98/span 12">2020</span>
+      <span class="stripe" style="grid-column:98/span 12"></span>
+      <span class="year" style="grid-column:110/span 12">2021</span>
+      <span class="year" style="grid-column:122/span 12">2022</span>
+      <span class="stripe" style="grid-column:122/span 12"></span>
+      <span class="year" style="grid-column:134/span 12">2023</span>
+      <span class="year" style="grid-column:146/span 12">2024</span>
+      <span class="stripe" style="grid-column:146/span 12"></span>
+      <span class="year" style="grid-column:158/span 12">2025</span>
+      <span class="year" style="grid-column:170/span 12">2026</span>
+      <span class="stripe" style="grid-column:170/span 12"></span>
+      <span class="lane" style="grid-row:2/span 2">Study</span>
+      <span class="lane" style="grid-row:4/span 2">Work</span>
+      <span class="lane" style="grid-row:6/span 2">Milestones</span>
+      <span class="bar study" style="grid-row:2;grid-column:2/50">BSc Software Engineering, Unipampa</span>
+      <span class="bar study" style="grid-row:2;grid-column:50/86">MSc Computer Science, UFSCar</span>
+      <span class="bar study" style="grid-row:2;grid-column:87/149">PhD Computer Science, USP</span>
+      <span class="bar study" style="grid-row:3;grid-column:123/149">PhD, La Rochelle</span>
+      <span class="bar work" style="grid-row:4;grid-column:16/42">Web and Java developer intern</span>
+      <span class="bar work" style="grid-row:4;grid-column:149/163">Eletrobras</span>
+      <span class="bar work" style="grid-row:4;grid-column:163/182">Kunumi</span>
+      <span class="mark" style="grid-row:6;grid-column:38/span 30">Outstanding Student award</span>
+      <span class="mark" style="grid-row:6;grid-column:86/span 30">Nature Machine Intelligence</span>
+      <span class="mark" style="grid-row:6;grid-column:122/span 30">Microsoft Research Fellowship</span>
+      <span class="mark" style="grid-row:7;grid-column:134/span 30">Information Sciences paper</span>
+      <span class="mark" style="grid-row:6;grid-column:164/span 18">Active-DiNTS preprint</span>
+    </div>
+  </section>
+
+  <section class="band history" aria-label="Experience and education">
+    <div>
+      <h2>Experience</h2>
+      <ol>
+        <li>
+          <time>2025–now</time>
+          <div>
+            <h3>Data Scientist</h3>
+            <p>Kunumi Research Institute, Brazil</p>
+          </div>
+        </li>
+        <li>
+          <time>2024–2025</time>
+          <div>
+            <h3>Data Scientist</h3>
+            <p>Eletrobras (Centrais Elétricas Brasileiras), Brazil</p>
+          </div>
+        </li>
+        <li>
+          <time>2020</time>
+          <div>
+            <h3>Teaching Assistant Intern</h3>
+            <p>ICMC, University of São Paulo</p>
+          </div>
+        </li>
+        <li>
+          <time>2014–2015</time>
+          <div>
+            <h3>Java Developer Intern</h3>
+            <p>Porthal Systems, Brazil</p>
+          </div>
+        </li>
+        <li>
+          <time>2013–2014</time>
+          <div>
+            <h3>Web Developer Intern</h3>
+            <p>Federal University of Pampa, Brazil</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <ol>
+        <li>
+          <time>2022–2024</time>
+          <div>
+            <h3>PhD in Computer Science, double degree</h3>
+            <p>La Rochelle Université, France. Supervised by Muriel Visani and Thierry Urruty (Université de Poitiers).</p>
+          </div>
+        </li>
+        <li>
+          <time>2019–2024</time>
+          <div>
+            <h3>PhD in Computer Science</h3>
+            <p>ICMC, University of São Paulo, Brazil. Supervised by André C. P. L. F. de Carvalho.</p>
+          </div>
+        </li>
+        <li>
+          <time>2016–2018</time>
+          <div>
+            <h3>MSc in Computer Science</h3>
+            <p>Federal University of São Carlos, Brazil. Supervised by Ricardo Cerri.</p>
+          </div>
+        </li>
+        <li>
+          <time>2012–2015</time>
+          <div>
+            <h3>BSc in Software Engineering</h3>
+            <p>Federal University of Pampa, Brazil. Outstanding Student of the degree, 2015.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="publications">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li>
+        <time datetime="2026">2026</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2610.04787">Active-DiNTS: Active Differentiable Network Topology Search</a></h3>
+          <p><b>G. T. Pereira</b>, T. Urruty, M. Visani, A. C. P. L. F. de Carvalho</p>
+          <p>arXiv preprint 2610.04787</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2023">2023</time>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.ins.2023.119642">Neural Architecture Search with Interpretable Meta-Features and Fast Predictors</a></h3>
+          <p><b>G. T. Pereira</b>, I. Santos, L. Garcia, T. Urruty, M. Visani, A. C. P. L. F. de Carvalho</p>
+          <p>Information Sciences, vol. 649, 119642</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2021">2021</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2106.03954">Evaluating Meta-Feature Selection for the Algorithm Recommendation Problem</a></h3>
+          <p><b>G. T. Pereira</b>, M. R. Santos, A. C. P. L. F. de Carvalho</p>
+          <p>arXiv preprint 2106.03954</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div>
+          <h3><a href="https://www.nature.com/articles/s42256-019-0116-2">Bringing robustness against adversarial attacks</a></h3>
+          <p><b>G. T. Pereira</b>, A. C. P. L. F. de Carvalho</p>
+          <p>Nature Machine Intelligence, vol. 1, 499–500</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/1910.07012">Transfer Learning for Algorithm Recommendation</a></h3>
+          <p><b>G. T. Pereira</b>, M. R. Santos, E. Alcobaça, R. G. Mantovani, A. C. P. L. F. de Carvalho</p>
+          <p>LatinX in AI Research Workshop at NeurIPS, Vancouver</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div>
+          <h3><a href="https://dl.acm.org/doi/abs/10.1145/3321707.3321863">A Lexicographic Genetic Algorithm for Hierarchical Classification Rule Induction</a></h3>
+          <p><b>G. T. Pereira</b>, P. H. R. Gabriel, R. Cerri</p>
+          <p>GECCO, Prague</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div>
+          <h3><a href="https://link.springer.com/chapter/10.1007/978-3-030-30241-2_61">Hierarchical Classification of Transposable Elements with a Weighted Genetic Algorithm</a></h3>
+          <p><b>G. T. Pereira</b>, P. H. R. Gabriel, R. Cerri</p>
+          <p>EPIA Conference on Artificial Intelligence, Vila Real</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2019">2019</time>
+        <div>
+          <h3><a href="https://sol.sbc.org.br/index.php/eniac/article/view/9291/9193">Evaluating Vector Representations from User’s Reviews in a Recommendation Task</a></h3>
+          <p>V. R. Tonon, T. P. da Silva, V. Ferreira, <b>G. T. Pereira</b>, S. O. Rezende</p>
+          <p>ENIAC, Salvador</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2018">2018</time>
+        <div>
+          <h3><a href="https://periodicos.ufmg.br/index.php/jidm/article/view/401">Hierarchical and Non-Hierarchical Classification of Transposable Elements with a Genetic Algorithm</a></h3>
+          <p><b>G. T. Pereira</b>, R. Cerri</p>
+          <p>Journal of Information and Data Management, vol. 9, no. 2, 163–178</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2018">2018</time>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/abstract/document/8477642">A Genetic Algorithm for Transposable Elements Hierarchical Classification Rule Induction</a></h3>
+          <p><b>G. T. Pereira</b>, B. Z. Santos, R. Cerri</p>
+          <p>IEEE Congress on Evolutionary Computation, Rio de Janeiro</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2018">2018</time>
+        <div>
+          <h3><a href="https://ieeexplore.ieee.org/abstract/document/8575650">Strategies for Selection of Positive and Negative Instances in the Hierarchical Classification of Transposable Elements</a></h3>
+          <p>B. Z. Santos, <b>G. T. Pereira</b>, F. K. Nakano, R. Cerri</p>
+          <p>BRACIS, São Paulo</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2017">2017</time>
+        <div>
+          <h3><a href="http://www.facom.ufu.br/~kdmile/proceedings/anais-kdmile-2017.pdf">Hierarchical and Non-Hierarchical Classification of Transposable Elements</a></h3>
+          <p><b>G. T. Pereira</b>, R. Cerri</p>
+          <p>KDMiLe, Uberlândia</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="band contact" id="contact">
+  <h2>Have a hard problem and not enough data? Let’s collaborate!</h2>
+  <p class="lede">I’m always happy to talk about research and applied AI. Tell me what you’re working on.</p>
+  <a class="contact-mail" href="mailto:geantrinpereira@gmail.com">geantrinpereira@gmail.com</a>
+  <ul>
+    <li><a href="https://www.linkedin.com/in/gean-trindade">LinkedIn</a></li>
+    <li><a href="https://github.com/geantrindade">GitHub</a></li>
+    <li><a href="https://scholar.google.com.br/citations?user=lVhupSUAAAAJ&amp;hl=en">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0001-6586-6401">ORCID</a></li>
+    <li><a href="https://www.researchgate.net/profile/Gean-Pereira">ResearchGate</a></li>
+    <li><a href="/cv/">CV</a></li>
+  </ul>
+</footer>
+<script src="/js/topology.js"></script>
+</body>
+</html>

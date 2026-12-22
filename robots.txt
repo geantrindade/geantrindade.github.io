@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geantrindade.github.io/sitemap.xml
